@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T21:33:34.480Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1795988004181-31",
+      "title": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter",
+      "summary": "Leopold Aschenbrenner, the former OpenAI researcher turned hedge fund founder,  is back in the public eye with some startling predictions about AI.",
+      "url": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
+      "source": "Business Insider",
+      "publishedAt": "2026-11-28T21:11:15Z",
+      "imageUrl": "https://i.insider.com/6b0b3c4bd6c5d341c9b4e13e?width=1200&format=jpeg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": false,
+      "titleZh": "Leopold Aschenbrenner泄露的投资者信中的5个最疯狂的人工智能预测",
+      "summaryZh": "前OpenAI研究员、对冲基金创始人利奥波德·阿申布伦纳（Leopold Aschenbrenner）因对人工智能的一些惊人预测而重返公众视野。"
+    },
+    {
+      "id": "newsapi-1795988004182-42",
+      "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+      "summary": "The Oura Ring 5 and Ring 4 are both on sale. Here’s how their Black Friday deals compare and which smart ring is the better buy.",
+      "url": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+      "source": "Wired",
+      "publishedAt": "2026-11-28T21:00:00Z",
+      "imageUrl": "https://media.wired.com/photos/6a1705b3ffcf41ce6042581a/16:9/w_1200,h_675,c_limit/New%20Oura%20Ring%205%20News%20top%20art%20052026%20SOURCE%20Oura.jpg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "Oura Ring 5在黑色星期五和网络周（2026）降价100美元",
+      "summaryZh": "Oura Ring 5和Ring 4都在打折。以下是他们的黑色星期五交易的比较，以及哪款智能戒指更值得购买。"
+    },
+    {
+      "id": "newsapi-1795988004183-52",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users wo…",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "publishedAt": "2026-11-28T18:54:58Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,10.741906587151,100,78.516186825698",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "三星正在测试一项功能，可以改变你已经拍摄的照片的角度",
+      "summaryZh": "Android Authority在One UI 9.5的测试版中发现了代码，该代码引用了一个名为Recompose的功能，该功能可能会让你在拍摄照片后更改照片的角度。该代码是三星照片编辑器应用程序的一部分，建立在现有的Move工具之上。用户wo…"
+    },
+    {
+      "id": "newsapi-1795988004184-146",
+      "title": "Tech Loves Jensen’s Return. America Does Not",
+      "summary": "",
+      "url": "https://www.theinformation.com/articles/tech-loves-jensens-return-america",
+      "source": "The Information",
+      "publishedAt": "2026-11-28T16:00:48Z",
+      "imageUrl": null,
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "Tech喜欢Jensen的回归。美国没有"
+    },
+    {
+      "id": "newsapi-1795988004183-90",
+      "title": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
+      "summary": "Bezos once told employees Amazon would go bankrupt. Now 32, it's No. 1 on the 2026 Fortune 500 and spending about $220 billion this year, mostly on AI and AWS.",
+      "url": "https://fortune.com/2026/11/28/fortune-500-amazon-jeff-bezos-30-years-company/",
+      "source": "Fortune",
+      "publishedAt": "2026-11-28T09:22:00Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-51042943-e1795542447875.jpg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": false,
+      "titleZh": "杰夫·贝佐斯预测亚马逊总有一天会破产。只有一位财富500强第一",
+      "summaryZh": "贝索斯曾告诉员工，亚马逊将破产。现年32岁的亚马逊在2026年《财富》500强中排名第一，今年的支出约为2200亿美元，主要用于人工智能和AWS。"
+    }
+  ]
+}
