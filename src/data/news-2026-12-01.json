@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01T04:25:55.909Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1796099150175-97",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "source": "CNBC",
+      "publishedAt": "2026-11-30T02:19:30Z",
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108553240-17949333922026-11-17t163422z_8978460_rc2spoab868l_rtrmadp_0_iran-crisis-tanker.jpeg?v=1794934694&w=1200&h=675",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "伊朗伊斯兰革命卫队声称，第三艘油轮在霍尔木兹海峡触雷",
+      "summaryZh": "伊朗革命卫队表示，由于航运量仍低于战前水平，第三艘油轮在霍尔木兹海峡触雷。"
+    },
+    {
+      "id": "newsapi-1796099150176-111",
+      "title": "After a big rebound, tech stocks face ‘another moment of truth’ as Jensen Huang heads to Capitol Hill while SpaceX and Tesla reportedly near merger",
+      "summary": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday.",
+      "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
+      "source": "Fortune",
+      "publishedAt": "2026-11-30T00:10:44Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2249112199-e1795994498796.jpg",
+      "category": "musk",
+      "company": "SpaceX",
+      "topic": "Funding / M&A",
+      "topNews": true,
+      "titleZh": "在大幅反弹后，科技股面临“另一个真相时刻”，黄仁勋前往国会山，而据报道SpaceX和特斯拉即将合并",
+      "summaryZh": "黄将在国会山接受严肃的质询，他将于周二闭门作证，并于周四公开作证。"
+    },
+    {
+      "id": "newsapi-1796099150177-116",
+      "title": "India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-11-30T00:02:01Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg?resize=1200,800",
+      "category": "musk",
+      "company": "SpaceX",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "印度太空基地筹集7500万美元建造SpaceX式可重复使用火箭",
+      "summaryZh": "这家总部位于班加罗尔的初创公司计划于2029年进行首次轨道发射，其火箭由与SpaceX的猛禽相同的燃烧循环的发动机提供动力。"
+    }
+  ]
+}
