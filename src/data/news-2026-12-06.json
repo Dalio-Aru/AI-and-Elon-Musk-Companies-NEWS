@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T21:37:44.580Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1796593055210-120",
+      "title": "Elon Musk brands Lewis Hamilton a 'hypocrite' after the F1 driver calls out the ultra-rich",
+      "summary": "F1 driver Lewis Hamilton, one of the world's highest-paid athletes, criticized wealth inequality during a recent press conference.",
+      "url": "https://www.businessinsider.com/lewis-hamilton-elon-musk-ultra-rich-billionaires-trillionaires-wealth-inequality-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-05T17:15:42Z",
+      "imageUrl": "https://i.insider.com/6b1426c0570b75420325fc2d?width=1200&format=jpeg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": false,
+      "titleZh": "埃隆·马斯克称刘易斯·汉密尔顿为“伪君子”，此前这位F1车手称其为超级富豪",
+      "summaryZh": "F1车手刘易斯·汉密尔顿是世界上收入最高的运动员之一，他在最近的一次新闻发布会上批评了财富不平等。"
+    },
+    {
+      "id": "newsapi-1796593055210-142",
+      "title": "Port of Oakland gets a new charging depot",
+      "summary": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port used the event to confirm a 300-unit Tesla Semi truck order!…",
+      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+      "source": "Electrek",
+      "publishedAt": "2026-12-05T14:31:39Z",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/watt_ev_MAIN.jpg?quality=82&strip=all",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "奥克兰港新建充电站",
+      "summaryZh": "WattEV本周在奥克兰港举行了剪彩仪式，庆祝其第八个重型电动卡车充电站的盛大开业。这也将是一场繁忙的活动——因为港口利用这次活动确认了一份300辆特斯拉半卡车的订单！…"
+    },
+    {
+      "id": "newsapi-1796593055211-146",
+      "title": "While Nvidia CEO Jensen Huang enjoys an over $120 billion net worth, his fellow cofounder Curtis Priem sold out in 2006—and missed out on $450 billion",
+      "summary": "Nvidia cofounder Curtis Priem sold his 13% stake by 2006—but if he hadn’t, today it’d be worth over $450 billion, and he’d be the second richest man alive",
+      "url": "https://fortune.com/article/nvidia-cofounder-curtis-priem-sold-13-percent-stake-early-could-be-worth-450-billion-missed-opportunity/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-05T14:26:27Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/02/GettyImages-2244290743-e1771862810709.jpg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Chips",
+      "topNews": false,
+      "titleZh": "虽然英伟达首席执行官黄仁勋拥有超过1200亿美元的净资产，但他的联合创始人柯蒂斯·普里姆在2006年卖掉了，错过了4500亿美元",
+      "summaryZh": "英伟达联合创始人柯蒂斯·普里姆在2006年出售了他13%的股份，但如果他没有出售，今天的股份价值将超过4500亿美元，他将成为世界上第二富有的人"
+    },
+    {
+      "id": "newsapi-1796593055209-80",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "publishedAt": "2026-12-05T14:09:12Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "category": "ai",
+      "company": null,
+      "topic": "Robotics",
+      "topNews": true,
+      "titleZh": "如何训练你的机器人，奥德赛首席执行官奥利弗·卡梅伦",
+      "summaryZh": "今天我们有一个有趣的解码器集——我们在AWS re:Invent会议上与Oliver Cameron一起进行的现场录制。他是Odyssey的首席执行官，Odyssey是一家人工智能公司，致力于构建所谓的世界模型，可以在现实中控制机器人和其他机械设备…"
+    },
+    {
+      "id": "newsapi-1796593055209-89",
+      "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+      "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-05T12:00:01Z",
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108562568-1796226695108-gettyimages-2307304933-AFP_D9AC9GH.jpeg?v=1796226722&w=1200&h=675",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "黄仁勋在华盛顿的失利让开源人工智能开发人员感到紧张",
+      "summaryZh": "英伟达（Nvidia）的黄仁勋（Jensen Huang）一直是开源人工智能的冠军。他的丑闻让社区关注这项技术的未来。"
+    }
+  ]
+}
