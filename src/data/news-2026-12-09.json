@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T00:32:16.578Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1796776329216-11",
+      "title": "Next holiday season, most Americans will be using AI agents to help with their shopping, CEOs predict",
+      "summary": "Twilio’s CEO says “for sure” most of the Brainstorm AI crowd will shop with an AI agent within a year. Brex’s CEO: “I hope so.”",
+      "url": "https://fortune.com/2026/12/07/ai-shopping-agents-next-holiday-season-brex-twilio-capital-one-brainstorm-ai/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-08T00:27:09Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/12/agents-of-commerce-brainstorm-ai-2026.jpg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "首席执行官预测，下一个假期，大多数美国人将使用人工智能代理来帮助他们购物",
+      "summaryZh": "Twilio的首席执行官表示，“可以肯定的是”，大多数头脑风暴人工智能人群将在一年内与人工智能代理一起购物。Brex的首席执行官：“我希望如此。”"
+    },
+    {
+      "id": "newsapi-1796776329216-24",
+      "title": "Todd Blanche’s PR spin for Jensen Huang and Nvidia",
+      "summary": "Attorney General Todd Blanche’s extraordinary actions have led many critics to describe him as President Donald Trump’s lawyer more than the country’s. But now he’s going to bat for Nvidia and its embattled CEO Jensen Huang.",
+      "url": "https://www.cnn.com/2026/12/07/politics/todd-blanche-jensen-huang-nvidia",
+      "source": "CNN",
+      "publishedAt": "2026-12-08T00:20:14Z",
+      "imageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2306689164.jpg?c=original",
+      "category": "ai",
+      "company": null,
+      "topic": "Chips",
+      "topNews": true,
+      "titleZh": "Todd Blanche为黄仁勋和英伟达做公关",
+      "summaryZh": "司法部长托德·布兰奇的非凡行为导致许多批评者将他描述为唐纳德·特朗普总统的律师，而不是该国的律师。但现在他将为英伟达及其四面楚歌的首席执行官黄仁勋助阵。"
+    },
+    {
+      "id": "newsapi-1796776329217-27",
+      "title": "Why Google’s search chief insists AI is the ‘best thing that’s ever happened’ despite it leading to the ‘splinternet’",
+      "summary": "Google’s Nick Fox says AI drove the fastest search query growth in five years—and the ads will come slowly, on purpose.",
+      "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-08T00:19:49Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55696283873_01712bb068_k.jpg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "为什么谷歌的搜索主管坚称人工智能是“有史以来最好的事情”，尽管它导致了“分裂网络”",
+      "summaryZh": "谷歌的尼克·福克斯（Nick Fox）表示，人工智能推动了五年来最快的搜索查询增长，而广告将故意缓慢出现。"
+    },
+    {
+      "id": "newsapi-1796776329217-65",
+      "title": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five",
+      "summary": "At Fortune Brainstorm AI, Quantinuum CEO Raj Hazra, whose company went public in June, pitched quantum computing mainly as a drug-discovery business worth “billions” and didn’t get into last week’s encryption scare.",
+      "url": "https://fortune.com/2026/12/07/quantinuum-ceo-raj-hazra-quantum-computing-drug-discovery-jensen-huang-15-years-brainstorm-ai/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-08T00:11:09Z",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/12/raj-hazra-quantinuum-brainstorm-ai-2026.jpg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": false,
+      "titleZh": "一位量子首席执行官表示，人工智能将10000种候选药物减少到500种，他的机器将它们减少到5种",
+      "summaryZh": "在《财富》人工智能头脑风暴大会上，Quantinuum首席执行官Raj Hazra（其公司于6月上市）将量子计算主要定位为价值“数十亿”的药物发现业务，并没有陷入上周的加密恐慌。"
+    }
+  ]
+}
