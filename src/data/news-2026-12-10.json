@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-10T04:53:43.737Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1796878413960-2",
+      "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+      "summary": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's …",
+      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "source": "The Verge",
+      "publishedAt": "2026-12-09T04:50:16Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "category": "ai",
+      "company": null,
+      "topic": "LLMs",
+      "topNews": true,
+      "titleZh": "Rivian将把Claude、OpenAI Voice和定时星巴克订单运送到其电动汽车上",
+      "summaryZh": "随着汽车制造商急于在他们的汽车上添加人工智能功能，Rivian正在引入一些业内最知名的公司：OpenAI和Anthropic。该公司今天宣布，它正在整合两个人工智能实验室的模型——OpenAI的GPT Live语音模型和Anthropic的…"
+    },
+    {
+      "id": "newsapi-1796878413962-38",
+      "title": "Bitcoin’s 68% crash stands apart from previous crypto meltdowns",
+      "summary": "The largest cryptocurrency has fallen for nine straight weeks, while a gauge of expected volatility surged beyond levels seen during the collapse of crypto exchange FTX in 2022",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-09T04:30:55Z",
+      "imageUrl": "https://bl-i.thgim.com/public/todays-paper/tp-others/tp-variety/fsu30o/article71778911.ece/alternates/LANDSCAPE_1200/Bitcoin-wipes-oGC8GSUKK2.4.jpg.jpg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "比特币68%的崩溃与之前的加密货币崩溃不同",
+      "summaryZh": "最大的加密货币已连续九周下跌，而预期波动性指标飙升至2022年加密货币交易所FTX崩溃时的水平之上"
+    },
+    {
+      "id": "newsapi-1796878413964-97",
+      "title": "Elon Musk Could Be Part of Coming Telecom Deal Era",
+      "summary": "",
+      "url": "https://www.theinformation.com/articles/elon-musk-part-coming-telecom-deal-era",
+      "source": "The Information",
+      "publishedAt": "2026-12-09T01:01:09Z",
+      "imageUrl": null,
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "埃隆·马斯克可能成为即将到来的电信交易时代的一部分"
+    },
+    {
+      "id": "newsapi-1796878413964-99",
+      "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+      "summary": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars.\n\n\n\nBloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a…",
+      "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+      "source": "Electrek",
+      "publishedAt": "2026-12-09T00:34:13Z",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all",
+      "category": "musk",
+      "company": "Tesla",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "特斯拉4680名电池主管离职，因为电池阻碍了汽车生产",
+      "summaryZh": "特斯拉失去了负责其内部4680个电池的高管，该公司表示，为了制造更多的汽车，需要更多的电池。"
+    },
+    {
+      "id": "newsapi-1796878413963-57",
+      "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
+      "summary": "Next year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traf…",
+      "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
+      "source": "The Verge",
+      "publishedAt": "2026-12-09T00:29:26Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/P2P-Static-Hero.jpg?quality=90&strip=all&crop=0,10.673995286123,100,78.652009427754",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "Rivian的新点对点驾驶助理的自信让我感到惊讶",
+      "summaryZh": "明年，Rivian计划推出点对点、免提（但着眼于）辅助驾驶功能，这标志着其内部自动驾驶推动的最大考验。该系统旨在处理当地道路和复杂的城市环境，包括交通拥堵…"
+    }
+  ]
+}
