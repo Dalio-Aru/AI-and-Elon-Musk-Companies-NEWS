@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T06:57:11.193Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1796972227595-90",
+      "title": "Elon Musk wants to build a million space data centers. The FCC's chair says there should be more.",
+      "summary": "The FCC is poised to give SpaceX's rivals a shot at launching their own huge constellations, said its chair, Brendan Carr.",
+      "url": "https://www.businessinsider.com/spacex-build-million-data-centers-space-fcc-brendan-carr-more-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-10T06:07:28Z",
+      "imageUrl": "https://i.insider.com/6b1a3a47efeedefff8b7b3c8?width=1200&format=jpeg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "埃隆·马斯克希望建造100万个太空数据中心。美国联邦通信委员会主席表示，应该有更多。",
+      "summaryZh": "美国联邦通信委员会主席布兰登·卡尔表示，该委员会准备让SpaceX的竞争对手尝试发射自己的大型星座。"
+    },
+    {
+      "id": "newsapi-1796972227596-93",
+      "title": "Jay-Z’s lawyer says the rapper changed how he thinks about missed investment opportunities",
+      "summary": "Attorney Alex Spiro, whose clients have included Elon Musk and Jay-Z, still remembers something the rapper told him about investing.",
+      "url": "https://www.businessinsider.com/alex-spiro-lawyer-jayz-investment-opportunity-lesson-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-10T06:00:58Z",
+      "imageUrl": "https://i.insider.com/6b1a17a3efeedefff8b7b3aa?width=1200&format=jpeg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Funding / M&A",
+      "topNews": true,
+      "titleZh": "Jay-Z的律师表示，这位说唱歌手改变了他对错失投资机会的看法",
+      "summaryZh": "律师亚历克斯·斯皮罗的客户包括埃隆·马斯克和Jay-Z，他仍然记得这位说唱歌手告诉他关于投资的一些事情。"
+    }
+  ]
+}
