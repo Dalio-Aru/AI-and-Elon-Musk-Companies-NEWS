@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T06:53:44.666Z",
+  "source": "newsapi.org",
+  "items": [
+    {
+      "id": "newsapi-1797404017358-4",
+      "title": "A Chinese CEO dropped his ‘magic’ formula for getting people hooked on AI microdramas",
+      "summary": "Fang Han said at a presentation that his company now makes over 200 AI-generated microdramas a month marketed at global audiences.",
+      "url": "https://www.businessinsider.com/chinese-ceo-kunlun-tech-fang-han-formula-hooked-microdramas-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T06:50:27Z",
+      "imageUrl": "https://i.insider.com/6b20d91a1d46fc6a7bdf80c0?width=1200&format=jpeg",
+      "category": "ai",
+      "company": null,
+      "topic": "Other",
+      "topNews": false,
+      "titleZh": "一位中国首席执行官放弃了让人们沉迷于人工智能微观模型的“神奇”公式",
+      "summaryZh": "方舟子在一次演讲中表示，他的公司现在每月制作200多个人工智能生成的微模型，面向全球观众销售。"
+    },
+    {
+      "id": "newsapi-1797404017360-102",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+      "source": "BBC News",
+      "publishedAt": "2026-12-15T04:15:13Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "特朗普表示，在普京向G20发表讲话后，结束乌克兰战争需要两个人跳探戈",
+      "summaryZh": "周二是G20主席国移交给英国参加明年峰会之前，在迈阿密举行的最后一天会谈。"
+    },
+    {
+      "id": "newsapi-1797404017360-112",
+      "title": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
+      "summary": "Not content to let the State get all the credit, the San Pedro Bay Ports are launching their own Truck Voucher Incentive Program, “Truck VIP,” that’s offering area port operators up to $100,000 per truck to electrify.\n\n\n\n more…",
+      "url": "https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/",
+      "source": "Electrek",
+      "publishedAt": "2026-12-15T01:38:13Z",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/port_san-pedro.jpg?quality=82&strip=all",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "圣佩德罗湾港口斥资3100万美元投入更多电动卡车",
+      "summaryZh": "圣佩德罗湾港口不满足于让国家获得所有的信贷，他们正在推出自己的卡车券激励计划“卡车VIP”，为地区港口运营商提供每辆卡车高达10万美元的电动化服务。"
+    },
+    {
+      "id": "newsapi-1797404017360-122",
+      "title": "As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)",
+      "summary": "The UK government is considering relaxing its landmark electric vehicle rules, even in the face of inflated oil prices, a recordbreaking year for temperatures and wildfires, and EV sales that are already rising fast enough to meet the government’s current tar…",
+      "url": "https://electrek.co/2026/12/14/ev-sales-oil-costs-and-temperatures-are-spiking-so-uk-govt-pushes-more-gas/",
+      "source": "Electrek",
+      "publishedAt": "2026-12-15T00:35:00Z",
+      "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2025/04/Ford-free-EV-chargers-offer-UK.jpeg?quality=82&strip=all",
+      "category": "musk",
+      "company": "Other",
+      "topic": "Other",
+      "topNews": true,
+      "titleZh": "英国政府认为，随着电动汽车销量、石油成本和野火的飙升。更少的电动汽车？（更新）",
+      "summaryZh": "英国政府正在考虑放宽其具有里程碑意义的电动汽车规定，即使面对油价上涨、气温和野火创纪录的一年，以及电动汽车销量已经快速增长到足以满足政府目前的目标…"
+    }
+  ]
+}
